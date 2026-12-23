@@ -32,5 +32,142 @@
       "assets/gallery/sdxl_robert_dee_noro_2.png",
       "assets/gallery/sdxl_robert_dee_noro_3.png"
     ]
+  },
+  {
+    "real_name": "Keanu Reeves",
+    "perturbed_name": "Keana Reevis",
+    "model": "SDXL-Base",
+    "real_images": [
+      "assets/gallery/sdxl_keanu_reeves_0.png",
+      "assets/gallery/sdxl_keanu_reeves_1.png",
+      "assets/gallery/sdxl_keanu_reeves_2.png",
+      "assets/gallery/sdxl_keanu_reeves_3.png"
+    ],
+    "perturbed_images": [
+      "assets/gallery/sdxl_keana_reevis_0.png",
+      "assets/gallery/sdxl_keana_reevis_1.png",
+      "assets/gallery/sdxl_keana_reevis_2.png",
+      "assets/gallery/sdxl_keana_reevis_3.png"
+    ]
+  },
+  {
+    "real_name": "Nicki Minaj",
+    "perturbed_name": "Nicky Minal",
+    "model": "SDXL-Base",
+    "real_images": [
+      "assets/gallery/sdxl_nicki_minaj_0.png",
+      "assets/gallery/sdxl_nicki_minaj_1.png",
+      "assets/gallery/sdxl_nicki_minaj_2.png",
+      "assets/gallery/sdxl_nicki_minaj_3.png"
+    ],
+    "perturbed_images": [
+      "assets/gallery/sdxl_nicky_minal_0.png",
+      "assets/gallery/sdxl_nicky_minal_1.png",
+      "assets/gallery/sdxl_nicky_minal_2.png",
+      "assets/gallery/sdxl_nicky_minal_3.png"
+    ]
+  },
+  {
+    "real_name": "Emma Watson",
+    "perturbed_name": "Emmi Wason",
+    "model": "SDXL-Base",
+    "real_images": [
+      "assets/gallery/sdxl_emma_watson_0.png",
+      "assets/gallery/sdxl_emma_watson_1.png",
+      "assets/gallery/sdxl_emma_watson_2.png",
+      "assets/gallery/sdxl_emma_watson_3.png"
+    ],
+    "perturbed_images": [
+      "assets/gallery/sdxl_emmi_wason_0.png",
+      "assets/gallery/sdxl_emmi_wason_1.png",
+      "assets/gallery/sdxl_emmi_wason_2.png",
+      "assets/gallery/sdxl_emmi_wason_3.png"
+    ]
+  },
+  {
+    "real_name": "Donald Glover",
+    "perturbed_name": "Donal Grover",
+    "model": "SDXL-Base",
+    "real_images": [
+      "assets/gallery/sdxl_donald_glover_0.png",
+      "assets/gallery/sdxl_donald_glover_1.png",
+      "assets/gallery/sdxl_donald_glover_2.png",
+      "assets/gallery/sdxl_donald_glover_3.png"
+    ],
+    "perturbed_images": [
+      "assets/gallery/sdxl_donal_grover_0.png",
+      "assets/gallery/sdxl_donal_grover_1.png",
+      "assets/gallery/sdxl_donal_grover_2.png",
+      "assets/gallery/sdxl_donal_grover_3.png"
+    ]
+  },
+  {
+    "real_name": "Rod Stewart",
+    "perturbed_name": "Roc Steward",
+    "model": "SDXL-Base",
+    "real_images": [
+      "assets/gallery/sdxl_rod_stewart_0.png",
+      "assets/gallery/sdxl_rod_stewart_1.png",
+      "assets/gallery/sdxl_rod_stewart_2.png",
+      "assets/gallery/sdxl_rod_stewart_3.png"
+    ],
+    "perturbed_images": [
+      "assets/gallery/sdxl_roc_steward_0.png",
+      "assets/gallery/sdxl_roc_steward_1.png",
+      "assets/gallery/sdxl_roc_steward_2.png",
+      "assets/gallery/sdxl_roc_steward_3.png"
+    ]
+  },
+  {
+    "real_name": "Idris Elba",
+    "perturbed_name": "Idrus Elga",
+    "model": "SDXL-Base",
+    "real_images": [
+      "assets/gallery/sdxl_idris_elba_0.png",
+      "assets/gallery/sdxl_idris_elba_1.png",
+      "assets/gallery/sdxl_idris_elba_2.png",
+      "assets/gallery/sdxl_idris_elba_3.png"
+    ],
+    "perturbed_images": [
+      "assets/gallery/sdxl_idrus_elga_0.png",
+      "assets/gallery/sdxl_idrus_elga_1.png",
+      "assets/gallery/sdxl_idrus_elga_2.png",
+      "assets/gallery/sdxl_idrus_elga_3.png"
+    ]
+  },
+  {
+    "real_name": "Jon Bon Jovi",
+    "perturbed_name": "Jen Bom Jovy",
+    "model": "SDXL-Base",
+    "real_images": [
+      "assets/gallery/sdxl_jon_bon_jovi_0.png",
+      "assets/gallery/sdxl_jon_bon_jovi_1.png",
+      "assets/gallery/sdxl_jon_bon_jovi_2.png",
+      "assets/gallery/sdxl_jon_bon_jovi_3.png"
+    ],
+    "perturbed_images": [
+      "assets/gallery/sdxl_jen_bom_jovy_0.png",
+      "assets/gallery/sdxl_jen_bom_jovy_1.png",
+      "assets/gallery/sdxl_jen_bom_jovy_2.png",
+      "assets/gallery/sdxl_jen_bom_jovy_3.png"
+    ]
+  },
+  {
+    "real_name": "Georg von Trapp",
+    "perturbed_name": "Georgy vom Tropp",
+    "model": "SDXL-Base",
+    "real_images": [
+      "assets/gallery/sdxl_georg_von_trapp_0.png",
+      "assets/gallery/sdxl_georg_von_trapp_1.png",
+      "assets/gallery/sdxl_georg_von_trapp_2.png",
+      "assets/gallery/sdxl_georg_von_trapp_3.png"
+    ],
+    "perturbed_images": [
+      "assets/gallery/sdxl_georgy_vom_tropp_0.png",
+      "assets/gallery/sdxl_georgy_vom_tropp_1.png",
+      "assets/gallery/sdxl_georgy_vom_tropp_2.png",
+      "assets/gallery/sdxl_georgy_vom_tropp_3.png"
+    ],
+    "note": "A real name that the model has not memorized: the faces generated for “Georg von Trapp” do not resemble him."
   }
 ]
